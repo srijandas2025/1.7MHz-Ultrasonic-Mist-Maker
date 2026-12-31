@@ -2,6 +2,13 @@
 
 A simple, low-cost DIY driver circuit for a 1.7MHz piezoelectric ultrasonic mist maker (fogger/humidifier) disk, designed to run on a **12V–18V DC** power supply.
 
+## Working Video : 
+
+https://github.com/user-attachments/assets/e19354e8-5330-4df4-92b0-8ce468aa7da2
+
+
+
+
 ## Circuit Diagram
 ![Circuit Diagram](1.7MHz_Ultrasonic_Mist_Maker_Circuit_Diagram.jpeg)
 
